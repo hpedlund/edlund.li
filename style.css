@@ -61,10 +61,27 @@ p {
   text-wrap: pretty;
 }
 
+header p {
+  margin-top: 0.5rem;
+  font-size: 1.125rem;
+}
+
+.role {
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+  margin-top: 0.25rem;
+}
+
 a {
   display: inline-block;
   padding: 0.375rem 0;
-  color: inherit;
+  color: var(--text);
   text-decoration-color: var(--line);
   text-underline-offset: 0.25em;
 }
@@ -88,17 +105,17 @@ img {
 
 .family {
   display: grid;
-  gap: 1.5rem;
+  gap: 2rem;
   padding: 0;
   list-style: none;
 }
 
-/* Small screens: photo beside text, so everyone fits with little scrolling. */
+/* Small screens: photo beside text, to keep scrolling short. */
 .family li {
   display: grid;
   grid-template-columns: 2fr 3fr;
   gap: 1.25rem;
-  align-items: center;
+  align-items: start;
 }
 
 @media (min-width: 44rem) {
